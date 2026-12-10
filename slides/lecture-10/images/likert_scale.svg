@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="650" viewBox="0 0 1400 650" role="img" aria-labelledby="title desc">
+<title id="title">Παράδειγμα κλίμακας Likert</title><desc id="desc">Τρεις δηλώσεις με πέντε βαθμίδες συμφωνίας και ενδεικτικές απαντήσεις.</desc>
+<rect width="1400" height="650" fill="#ffffff"/>
+<rect x="40" y="35" width="1320" height="580" rx="24" fill="#f7fbff" stroke="#d6e4f0" stroke-width="1.5"/>
+<g font-family="Arial, DejaVu Sans, sans-serif">
+<text x="80" y="95" font-size="34" font-weight="700" fill="#17324d">Παράδειγμα κλίμακας Likert</text>
+<text x="80" y="135" font-size="21" fill="#3d556b">Οδηγία: Επιλέξτε τον βαθμό συμφωνίας σας με κάθε δήλωση.</text>
+
+<text x="610" y="189" text-anchor="middle" font-size="20" font-weight="700" fill="#17324d">1</text>
+<text x="610" y="220" text-anchor="middle" font-size="17" fill="#3d556b">Διαφωνώ</text>
+<text x="610" y="244" text-anchor="middle" font-size="17" fill="#3d556b">απόλυτα</text>
+<text x="765" y="189" text-anchor="middle" font-size="20" font-weight="700" fill="#17324d">2</text>
+<text x="765" y="232" text-anchor="middle" font-size="17" fill="#3d556b">Διαφωνώ</text>
+<text x="920" y="189" text-anchor="middle" font-size="20" font-weight="700" fill="#17324d">3</text>
+<text x="920" y="220" text-anchor="middle" font-size="17" fill="#3d556b">Ούτε συμφωνώ</text>
+<text x="920" y="244" text-anchor="middle" font-size="17" fill="#3d556b">ούτε διαφωνώ</text>
+<text x="1075" y="189" text-anchor="middle" font-size="20" font-weight="700" fill="#17324d">4</text>
+<text x="1075" y="232" text-anchor="middle" font-size="17" fill="#3d556b">Συμφωνώ</text>
+<text x="1230" y="189" text-anchor="middle" font-size="20" font-weight="700" fill="#17324d">5</text>
+<text x="1230" y="220" text-anchor="middle" font-size="17" fill="#3d556b">Συμφωνώ</text>
+<text x="1230" y="244" text-anchor="middle" font-size="17" fill="#3d556b">απόλυτα</text>
+<path d="M80 270 H1320" stroke="#d6e4f0" stroke-width="2"/>
+<text x="80" y="332" font-size="23" font-weight="500" fill="#1f2d3d">Το μάθημα ήταν ενδιαφέρον.</text>
+<circle cx="610" cy="325" r="17" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="765" cy="325" r="17" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="920" cy="325" r="17" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="1075" cy="325" r="17" fill="#3f7fbf" stroke="#2f5f8d" stroke-width="2.2"/>
+<circle cx="1075" cy="325" r="5" fill="#ffffff"/>
+<circle cx="1230" cy="325" r="17" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<path d="M80 377 H1320" stroke="#d6e4f0" stroke-width="1.5"/>
+<text x="80" y="437" font-size="23" font-weight="500" fill="#1f2d3d">Το περιεχόμενο ήταν κατανοητό.</text>
+<circle cx="610" cy="430" r="17" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="765" cy="430" r="17" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="920" cy="430" r="17" fill="#3f7fbf" stroke="#2f5f8d" stroke-width="2.2"/>
+<circle cx="920" cy="430" r="5" fill="#ffffff"/>
+<circle cx="1075" cy="430" r="17" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="1230" cy="430" r="17" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<path d="M80 482 H1320" stroke="#d6e4f0" stroke-width="1.5"/>
+<text x="80" y="542" font-size="23" font-weight="500" fill="#1f2d3d">Το μάθημα ήταν χρήσιμο.</text>
+<circle cx="610" cy="535" r="17" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="765" cy="535" r="17" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="920" cy="535" r="17" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="1075" cy="535" r="17" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="1230" cy="535" r="17" fill="#3f7fbf" stroke="#2f5f8d" stroke-width="2.2"/>
+<circle cx="1230" cy="535" r="5" fill="#ffffff"/>
+</g></svg>

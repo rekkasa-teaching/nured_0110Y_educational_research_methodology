@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700" role="img" aria-labelledby="title desc">
+  <title id="title">Παράδειγμα κλίμακας σημασιολογικής διαφοροποίησης</title>
+  <desc id="desc">Παράδειγμα ερωτηματολογίου με τρεις διπολικές κλίμακες 7 σημείων.</desc>
+  <defs>
+    <style>
+      .title { font: 700 34px 'Arial', sans-serif; fill: #17324d; }
+      .subtitle { font: 400 18px 'Arial', sans-serif; fill: #3d556b; }
+      .header { font: 700 16px 'Arial', sans-serif; fill: #17324d; }
+      .label { font: 600 22px 'Arial', sans-serif; fill: #1f2d3d; }
+      .small { font: 400 16px 'Arial', sans-serif; fill: #586a7a; }
+      .num { font: 600 16px 'Arial', sans-serif; fill: #4f6274; }
+      .foot { font: 400 15px 'Arial', sans-serif; fill: #55697e; }
+      .line { stroke: #9fb2c3; stroke-width: 3; }
+      .tick { stroke: #9fb2c3; stroke-width: 2; }
+      .dot { fill: #ffffff; stroke: #587796; stroke-width: 2.2; }
+      .selected { fill: #3f7fbf; stroke: #2f5f8d; stroke-width: 2.2; }
+      .card { fill: #f7fbff; stroke: #d6e4f0; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="40" y="35" width="1320" height="630" rx="24" class="card"/>
+
+  <text x="80" y="95" class="title">Παράδειγμα κλίμακας σημασιολογικής διαφοροποίησης</text>
+  <text x="80" y="128" class="subtitle">Οδηγία: Επιλέξτε το σημείο που εκφράζει καλύτερα την άποψή σας για το μάθημα.</text>
+
+  <text x="80" y="190" class="header">Δήλωση αξιολόγησης:</text>
+  <text x="290" y="190" class="subtitle">«Το μάθημα ήταν...»</text>
+
+  <!-- numbers row -->
+  <g transform="translate(0,0)">
+    <text x="585" y="228" class="small">Κλίμακα 7 σημείων</text>
+    <g>
+      <text x="430" y="252" class="num" text-anchor="middle">−3</text>
+      <text x="520" y="252" class="num" text-anchor="middle">−2</text>
+      <text x="610" y="252" class="num" text-anchor="middle">−1</text>
+      <text x="700" y="252" class="num" text-anchor="middle">0</text>
+      <text x="790" y="252" class="num" text-anchor="middle">+1</text>
+      <text x="880" y="252" class="num" text-anchor="middle">+2</text>
+      <text x="970" y="252" class="num" text-anchor="middle">+3</text>
+    </g>
+  </g>
+
+  <!-- Row 1 -->
+  <g transform="translate(0,0)">
+    <text x="120" y="330" class="label">Ευχάριστο</text>
+    <text x="1025" y="330" class="label">Δυσάρεστο</text>
+    <line x1="420" y1="320" x2="980" y2="320" class="line"/>
+    <line x1="430" y1="308" x2="430" y2="332" class="tick"/>
+    <line x1="520" y1="308" x2="520" y2="332" class="tick"/>
+    <line x1="610" y1="308" x2="610" y2="332" class="tick"/>
+    <line x1="700" y1="308" x2="700" y2="332" class="tick"/>
+    <line x1="790" y1="308" x2="790" y2="332" class="tick"/>
+    <line x1="880" y1="308" x2="880" y2="332" class="tick"/>
+    <line x1="970" y1="308" x2="970" y2="332" class="tick"/>
+    <circle cx="430" cy="320" r="17" class="dot"/>
+    <circle cx="520" cy="320" r="17" class="dot"/>
+    <circle cx="610" cy="320" r="17" class="selected"/>
+    <circle cx="700" cy="320" r="17" class="dot"/>
+    <circle cx="790" cy="320" r="17" class="dot"/>
+    <circle cx="880" cy="320" r="17" class="dot"/>
+    <circle cx="970" cy="320" r="17" class="dot"/>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(0,0)">
+    <text x="165" y="450" class="label">Εύκολο</text>
+    <text x="1070" y="450" class="label">Δύσκολο</text>
+    <line x1="420" y1="440" x2="980" y2="440" class="line"/>
+    <line x1="430" y1="428" x2="430" y2="452" class="tick"/>
+    <line x1="520" y1="428" x2="520" y2="452" class="tick"/>
+    <line x1="610" y1="428" x2="610" y2="452" class="tick"/>
+    <line x1="700" y1="428" x2="700" y2="452" class="tick"/>
+    <line x1="790" y1="428" x2="790" y2="452" class="tick"/>
+    <line x1="880" y1="428" x2="880" y2="452" class="tick"/>
+    <line x1="970" y1="428" x2="970" y2="452" class="tick"/>
+    <circle cx="430" cy="440" r="17" class="dot"/>
+    <circle cx="520" cy="440" r="17" class="dot"/>
+    <circle cx="610" cy="440" r="17" class="dot"/>
+    <circle cx="700" cy="440" r="17" class="selected"/>
+    <circle cx="790" cy="440" r="17" class="dot"/>
+    <circle cx="880" cy="440" r="17" class="dot"/>
+    <circle cx="970" cy="440" r="17" class="dot"/>
+  </g>
+
+  <!-- Row 3 -->
+  <g transform="translate(0,0)">
+    <text x="142" y="570" class="label">Χρήσιμο</text>
+    <text x="1068" y="570" class="label">Άχρηστο</text>
+    <line x1="420" y1="560" x2="980" y2="560" class="line"/>
+    <line x1="430" y1="548" x2="430" y2="572" class="tick"/>
+    <line x1="520" y1="548" x2="520" y2="572" class="tick"/>
+    <line x1="610" y1="548" x2="610" y2="572" class="tick"/>
+    <line x1="700" y1="548" x2="700" y2="572" class="tick"/>
+    <line x1="790" y1="548" x2="790" y2="572" class="tick"/>
+    <line x1="880" y1="548" x2="880" y2="572" class="tick"/>
+    <line x1="970" y1="548" x2="970" y2="572" class="tick"/>
+    <circle cx="430" cy="560" r="17" class="dot"/>
+    <circle cx="520" cy="560" r="17" class="selected"/>
+    <circle cx="610" cy="560" r="17" class="dot"/>
+    <circle cx="700" cy="560" r="17" class="dot"/>
+    <circle cx="790" cy="560" r="17" class="dot"/>
+    <circle cx="880" cy="560" r="17" class="dot"/>
+    <circle cx="970" cy="560" r="17" class="dot"/>
+  </g>
+
+    </svg>

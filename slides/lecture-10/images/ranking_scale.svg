@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="650" viewBox="0 0 1400 650" role="img" aria-labelledby="title desc">
+<title id="title">Παράδειγμα κλίμακας κατάταξης</title>
+<desc id="desc">Τέσσερα χαρακτηριστικά μαθήματος κατατάσσονται από το 1 έως το 4, χωρίς ισοβαθμίες.</desc>
+<rect width="1400" height="650" fill="#ffffff"/>
+<rect x="40" y="35" width="1320" height="580" rx="24" fill="#f7fbff" stroke="#d6e4f0" stroke-width="1.5"/>
+<g font-family="Arial, sans-serif">
+<text x="80" y="95" font-size="34" font-weight="700" fill="#17324d">Παράδειγμα κλίμακας κατάταξης</text>
+<text x="80" y="142" font-size="24" fill="#3d556b">Κατατάξτε τα χαρακτηριστικά του μαθήματος κατά σειρά σημαντικότητας.</text>
+<text x="80" y="176" font-size="20" fill="#3d556b">1 = σημαντικότερο, 4 = λιγότερο σημαντικό. Χρησιμοποιήστε κάθε αριθμό μία φορά.</text>
+<text x="110" y="244" font-size="22" font-weight="700" fill="#17324d">Χαρακτηριστικό</text>
+<text x="1070" y="213" text-anchor="middle" font-size="20" font-weight="700" fill="#17324d">Θέση κατάταξης</text>
+<text x="875" y="244" text-anchor="middle" font-size="22" font-weight="700" fill="#17324d">1</text>
+<text x="1005" y="244" text-anchor="middle" font-size="22" font-weight="700" fill="#17324d">2</text>
+<text x="1135" y="244" text-anchor="middle" font-size="22" font-weight="700" fill="#17324d">3</text>
+<text x="1265" y="244" text-anchor="middle" font-size="22" font-weight="700" fill="#17324d">4</text>
+<line x1="100" x2="1300" y1="259" y2="259" stroke="#d6e4f0" stroke-width="1.5"/>
+<text x="110" y="308" font-size="26" font-weight="600" fill="#1f2d3d">Περιεχόμενο του μαθήματος</text>
+<circle cx="875" cy="300" r="19" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="1005" cy="300" r="19" fill="#3f7fbf" stroke="#2f5f8d" stroke-width="2.2"/>
+<circle cx="1005" cy="300" r="6" fill="#ffffff"/>
+<circle cx="1135" cy="300" r="19" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="1265" cy="300" r="19" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<line x1="100" x2="1300" y1="341" y2="341" stroke="#d6e4f0" stroke-width="1.5"/>
+<text x="110" y="390" font-size="26" font-weight="600" fill="#1f2d3d">Τρόπος διδασκαλίας</text>
+<circle cx="875" cy="382" r="19" fill="#3f7fbf" stroke="#2f5f8d" stroke-width="2.2"/>
+<circle cx="875" cy="382" r="6" fill="#ffffff"/>
+<circle cx="1005" cy="382" r="19" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="1135" cy="382" r="19" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="1265" cy="382" r="19" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<line x1="100" x2="1300" y1="423" y2="423" stroke="#d6e4f0" stroke-width="1.5"/>
+<text x="110" y="472" font-size="26" font-weight="600" fill="#1f2d3d">Εκπαιδευτικό υλικό</text>
+<circle cx="875" cy="464" r="19" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="1005" cy="464" r="19" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="1135" cy="464" r="19" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="1265" cy="464" r="19" fill="#3f7fbf" stroke="#2f5f8d" stroke-width="2.2"/>
+<circle cx="1265" cy="464" r="6" fill="#ffffff"/>
+<line x1="100" x2="1300" y1="505" y2="505" stroke="#d6e4f0" stroke-width="1.5"/>
+<text x="110" y="554" font-size="26" font-weight="600" fill="#1f2d3d">Πρακτική χρησιμότητα</text>
+<circle cx="875" cy="546" r="19" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="1005" cy="546" r="19" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+<circle cx="1135" cy="546" r="19" fill="#3f7fbf" stroke="#2f5f8d" stroke-width="2.2"/>
+<circle cx="1135" cy="546" r="6" fill="#ffffff"/>
+<circle cx="1265" cy="546" r="19" fill="#ffffff" stroke="#587796" stroke-width="2.2"/>
+</g>
+</svg>
